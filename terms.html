@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EduAssist — Terms & Refunds</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <img src="assets/logo.png" alt="EduAssist logo">
+        <div>
+          <div style="font-weight:700; color:var(--brand)">EduAssist</div>
+          <div class="note-small">Terms & Refunds</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html" class="cta">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Terms of Service</h2>
+        <p class="sub">By booking EduAssist you agree to the following:</p>
+        <ul class="sub">
+          <li>Bookings require a non-refundable booking fee of ₦1,500 to confirm scheduling priority.</li>
+          <li>EduAssist will deliver services as described; timelines are agreed per booking.</li>
+          <li>Deliverables (notes, assignment help) are provided for academic support and guidance only.</li>
+          <li>Refunds are granted at the provider's discretion in the event of non-delivery or verifiable issues.</li>
+          <li>All communications occur via WhatsApp/Telegram after booking and payment proof.</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Privacy</h3>
+        <p class="sub">We do not create user accounts. Minimal booking info is stored in-session and shared via chat with the provider only.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="row" style="justify-content:space-between">
+        <div>© <span id="year"></span> EduAssist</div>
+        <div class="row">
+          <a data-wa class="pill">WhatsApp</a>
+          <a data-tg class="pill">Telegram</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
